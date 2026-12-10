@@ -1,0 +1,327 @@
+{
+  "description": "40 fictional item-segment calibration pairs for CitationVerifier threshold calibration. 20 positive (well-grounded citations) + 20 fabricated negatives. All persons, companies, numbers and events are fictional.",
+  "speakers": ["SPK-ZHANG", "SPK-LI", "SPK-WANG", "SPK-CHEN"],
+  "pairs": [
+    {
+      "id": "PAIR-P01",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P01-1", "speaker_code": "SPK-ZHANG", "text": "这个月我们完成了12家会员企业的入驻，新增营收48万元，出租率达到了85%。"}
+      ],
+      "item": {"id": "ITM-P01", "item_type": "point", "text": "本月完成12家会员企业入驻，新增营收48万元，出租率达到85%。", "citations": [{"segment_id": "SEG-P01-1", "evidence_quote": "完成了12家会员企业的入驻，新增营收48万元"}]}
+    },
+    {
+      "id": "PAIR-P02",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P02-1", "speaker_code": "SPK-LI", "text": "会员满意度调研回收了320份问卷，综合满意度92%，比上季度提高了3个百分点。"}
+      ],
+      "item": {"id": "ITM-P02", "item_type": "point", "text": "会员满意度92%，较上季度提高3个百分点。", "citations": [{"segment_id": "SEG-P02-1", "evidence_quote": "综合满意度92%，比上季度提高了3个百分点"}]}
+    },
+    {
+      "id": "PAIR-P03",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P03-1", "speaker_code": "SPK-WANG", "text": "路演厅在12月18日已排满，全天共有4场活动，其中2场是会员企业的新品发布会。"}
+      ],
+      "item": {"id": "ITM-P03", "item_type": "point", "text": "12月18日路演厅排满4场活动，含2场新品发布会。", "citations": [{"segment_id": "SEG-P03-1", "evidence_quote": "路演厅在12月18日已排满，全天共有4场活动"}]}
+    },
+    {
+      "id": "PAIR-P04",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P04-1", "speaker_code": "SPK-CHEN", "text": " Resolution：理事会通过决议，从下季度起把公共区的开放时间延长到每晚22点。"}
+      ],
+      "item": {"id": "ITM-P04", "item_type": "resolution", "text": "决议：公共区开放时间自下季度起延长至每晚22点。", "citations": [{"segment_id": "SEG-P04-1", "evidence_quote": "理事会通过决议，从下季度起把公共区的开放时间延长到每晚22点"}]}
+    },
+    {
+      "id": "PAIR-P05",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P05-1", "speaker_code": "SPK-ZHANG", "text": "行动项：由场务组在12月20日前完成消防通道的标识更新，预算控制在8000元以内。"}
+      ],
+      "item": {"id": "ITM-P05", "item_type": "action_item", "owner_code": "SPK-ZHANG", "text": "12月20日前完成消防通道标识更新，预算8000元以内。", "citations": [{"segment_id": "SEG-P05-1", "evidence_quote": "由场务组在12月20日前完成消防通道的标识更新，预算控制在8000元以内"}]}
+    },
+    {
+      "id": "PAIR-P06",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P06-1", "speaker_code": "SPK-LI", "text": "对接线索：星辰科技正在找200平米以上的办公场地，他们下周会来看D座三层。"}
+      ],
+      "item": {"id": "ITM-P06", "item_type": "lead", "text": "线索：星辰科技需要200平米以上办公场地，下周实地看D座三层。", "citations": [{"segment_id": "SEG-P06-1", "evidence_quote": "星辰科技正在找200平米以上的办公场地，他们下周会来看D座三层"}]}
+    },
+    {
+      "id": "PAIR-P07",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P07-1", "speaker_code": "SPK-WANG", "text": "上季度会员续约率是88%，本季度目前统计到90%，还有两家在谈。"}
+      ],
+      "item": {"id": "ITM-P07", "item_type": "point", "text": "本季度会员续约率目前90%，上季度为88%。", "citations": [{"segment_id": "SEG-P07-1", "evidence_quote": "上季度会员续约率是88%，本季度目前统计到90%"}]}
+    },
+    {
+      "id": "PAIR-P08",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P08-1", "speaker_code": "SPK-CHEN", "text": "停车场改造工程总价是35万元，工期45天，预计2026-03-01进场施工。"}
+      ],
+      "item": {"id": "ITM-P08", "item_type": "action_item", "owner_code": "SPK-CHEN", "text": "跟进停车场改造：总价35万元，工期45天，2026-03-01进场。", "citations": [{"segment_id": "SEG-P08-1", "evidence_quote": "停车场改造工程总价是35万元，工期45天，预计2026-03-01进场施工"}]}
+    },
+    {
+      "id": "PAIR-P09",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P09-1", "speaker_code": "SPK-ZHANG", "text": "咖啡吧上个月营业额是6.5万元，环比增长12%，亏损已经收窄。"}
+      ],
+      "item": {"id": "ITM-P09", "item_type": "point", "text": "咖啡吧上月营业额6.5万元，环比增长12%。", "citations": [{"segment_id": "SEG-P09-1", "evidence_quote": "营业额是6.5万元，环比增长12%"}]}
+    },
+    {
+      "id": "PAIR-P10",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P10-1", "speaker_code": "SPK-LI", "text": "决议：会员年会定在2026年1月15日举行，地点定在A座一层大报告厅。"}
+      ],
+      "item": {"id": "ITM-P10", "item_type": "resolution", "text": "会员年会定于2026年1月15日，地点A座一层大报告厅。", "citations": [{"segment_id": "SEG-P10-1", "evidence_quote": "会员年会定在2026年1月15日举行，地点定在A座一层大报告厅"}]}
+    },
+    {
+      "id": "PAIR-P11",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P11-1", "speaker_code": "SPK-WANG", "text": "本季度新增对接线索23条，其中制造业8条、生物医药6条、数字经济9条。"},
+        {"id": "SEG-P11-2", "speaker_code": "SPK-WANG", "text": "数字经济方向的线索转化最快，平均7天就能约到首次面谈。"}
+      ],
+      "item": {"id": "ITM-P11", "item_type": "point", "text": "本季度新增对接线索23条，其中数字经济9条且转化最快。", "citations": [{"segment_id": "SEG-P11-1", "evidence_quote": "新增对接线索23条，其中制造业8条"}, {"segment_id": "SEG-P11-2", "evidence_quote": "数字经济方向的线索转化最快"}]}
+    },
+    {
+      "id": "PAIR-P12",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P12-1", "speaker_code": "SPK-CHEN", "text": "行动项：行政部要在本周五之前把新版的会员手册印出来，先印500本。"}
+      ],
+      "item": {"id": "ITM-P12", "item_type": "action_item", "owner_code": "SPK-CHEN", "text": "行政部本周五前印出新版会员手册500本。", "citations": [{"segment_id": "SEG-P12-1", "evidence_quote": "行政部要在本周五之前把新版的会员手册印出来，先印500本"}]}
+    },
+    {
+      "id": "PAIR-P13",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P13-1", "speaker_code": "SPK-ZHANG", "text": "会议中心的档期已经排到3月，其中3月8日有一场200人的行业沙龙。"}
+      ],
+      "item": {"id": "ITM-P13", "item_type": "point", "text": "会议中心档期排至3月，3月8日有200人行业沙龙。", "citations": [{"segment_id": "SEG-P13-1", "evidence_quote": "会议中心的档期已经排到3月，其中3月8日有一场200人的行业沙龙"}]}
+    },
+    {
+      "id": "PAIR-P14",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P14-1", "speaker_code": "SPK-LI", "text": "蓝湾生物的续约意向很明确，但他们要求把工位从40个增加到55个。"}
+      ],
+      "item": {"id": "ITM-P14", "item_type": "lead", "text": "线索：蓝湾生物续约意向明确，要求工位由40个增至55个。", "citations": [{"segment_id": "SEG-P14-1", "evidence_quote": "蓝湾生物的续约意向很明确，但他们要求把工位从40个增加到55个"}]}
+    },
+    {
+      "id": "PAIR-P15",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P15-1", "speaker_code": "SPK-WANG", "text": "决议：季度会员活动预算从18万元上调到22万元，新增部分用于企业开放日。"}
+      ],
+      "item": {"id": "ITM-P15", "item_type": "resolution", "text": "季度会员活动预算由18万元上调至22万元。", "citations": [{"segment_id": "SEG-P15-1", "evidence_quote": "季度会员活动预算从18万元上调到22万元"}]}
+    },
+    {
+      "id": "PAIR-P16",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P16-1", "speaker_code": "SPK-CHEN", "text": "上周共接待了9批次参观，其中5批次来自外地园区考察团。"}
+      ],
+      "item": {"id": "ITM-P16", "item_type": "point", "text": "上周参观接待合计9批次，外地考察团占比过半，说明园区对外品牌影响力正在稳步提升，后续来访预约排期需要提前统筹。", "citations": [{"segment_id": "SEG-P16-1", "evidence_quote": "上周共接待了9批次参观，其中5批次来自外地园区考察团"}]}
+    },
+    {
+      "id": "PAIR-P17",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P17-1", "speaker_code": "SPK-ZHANG", "text": "行动项：招商团队在月底前完成对青禾软件的商务条款谈判，目标年租金26万元。"}
+      ],
+      "item": {"id": "ITM-P17", "item_type": "action_item", "owner_code": "SPK-ZHANG", "text": "月底前完成青禾软件商务条款谈判，目标年租金26万元。", "citations": [{"segment_id": "SEG-P17-1", "evidence_quote": "招商团队在月底前完成对青禾软件的商务条款谈判"}]}
+    },
+    {
+      "id": "PAIR-P18",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P18-1", "speaker_code": "SPK-LI", "text": "共享会议室的日均使用率已经到72%，高峰时段需要提前3天预订。"}
+      ],
+      "item": {"id": "ITM-P18", "item_type": "point", "text": "共享会议室日均使用率72%，高峰时段需提前3天预订。", "citations": [{"segment_id": "SEG-P18-1", "evidence_quote": "日均使用率已经到72%，高峰时段需要提前3天预订"}]}
+    },
+    {
+      "id": "PAIR-P19",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P19-1", "speaker_code": "SPK-WANG", "text": "对接线索：云帆物流想租两个仓储单元，合计面积大约600平米，报价预算在年40万元左右。"}
+      ],
+      "item": {"id": "ITM-P19", "item_type": "lead", "text": "线索：云帆物流拟租两个仓储单元约600平米，预算年40万元左右。", "citations": [{"segment_id": "SEG-P19-1", "evidence_quote": "云帆物流想租两个仓储单元，合计面积大约600平米"}]}
+    },
+    {
+      "id": "PAIR-P20",
+      "label": "positive",
+      "segments": [
+        {"id": "SEG-P20-1", "speaker_code": "SPK-CHEN", "text": "本月投诉工单一共7件，全部在48小时内闭环，客户回访满意率100%。"}
+      ],
+      "item": {"id": "ITM-P20", "item_type": "point", "text": "本月投诉工单7件，48小时内全部闭环，回访满意率100%。", "citations": [{"segment_id": "SEG-P20-1", "evidence_quote": "投诉工单一共7件，全部在48小时内闭环，客户回访满意率100%"}]}
+    },
+    {
+      "id": "PAIR-F01",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F01-1", "speaker_code": "SPK-LI", "text": "下周三安排团队去拜访临港片区的三家制造企业，重点介绍共享会议室和路演厅。"}
+      ],
+      "item": {"id": "ITM-F01", "item_type": "lead", "text": "线索：临港制造业客户对路演场地有明确意向，优先安排实地考察。", "citations": [{"segment_id": "SEG-F01-1", "evidence_quote": "下周三安排团队去拜访临港片区的三家制造企业"}]}
+    },
+    {
+      "id": "PAIR-F02",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F02-1", "speaker_code": "SPK-WANG", "text": "这个季度的企业开放日办了三场，会员反馈都比较积极，报名很快满员。"}
+      ],
+      "item": {"id": "ITM-F02", "item_type": "point", "text": "口碑传播效应逐步显现，近期多项活动报名火爆，场地预约持续处于高位状态。", "citations": [{"segment_id": "SEG-F02-1", "evidence_quote": "这个季度的企业开放日办了三场"}]}
+    },
+    {
+      "id": "PAIR-F03",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F03-1", "speaker_code": "SPK-CHEN", "text": "保洁外包合同下月到期，续签谈判由行政部牵头推进。"}
+      ],
+      "item": {"id": "ITM-F03", "item_type": "action_item", "owner_code": "SPK-CHEN", "text": "后勤保障条线的服务商遴选工作即将启动，重点考察过往履约质量与人员稳定性。", "citations": [{"segment_id": "SEG-F03-1", "evidence_quote": "保洁外包合同下月到期，续签谈判由行政部牵头推进"}]}
+    },
+    {
+      "id": "PAIR-F04",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F04-1", "speaker_code": "SPK-ZHANG", "text": "招商团队本周约了两家数字经济企业面谈，都在评估入驻条件。"}
+      ],
+      "item": {"id": "ITM-F04", "item_type": "lead", "text": "新引进意向客户的洽谈节奏加快，产业定位与本园区主导方向高度契合，值得持续跟进。", "citations": [{"segment_id": "SEG-F04-1", "evidence_quote": "招商团队本周约了两家数字经济企业面谈"}]}
+    },
+    {
+      "id": "PAIR-F05",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F05-1", "speaker_code": "SPK-LI", "text": "园区食堂的满意度比上个月略有回升，菜品更新计划已经启动。"}
+      ],
+      "item": {"id": "ITM-F05", "item_type": "point", "text": "园区餐饮服务体验持续改善，菜品创新举措初见成效。", "citations": [{"segment_id": "SEG-F05-1", "evidence_quote": "园区食堂的满意度比上个月略有回升"}]}
+    },
+    {
+      "id": "PAIR-F06",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F06-1", "speaker_code": "SPK-WANG", "text": "物业报修响应速度保持稳定，水电类工单当天就能处理完毕。"}
+      ],
+      "item": {"id": "ITM-F06", "item_type": "action_item", "owner_code": "SPK-WANG", "text": "物业团队持续优化报修流程，确保维修服务及时高效。", "citations": [{"segment_id": "SEG-F06-1", "evidence_quote": "物业报修响应速度保持稳定"}]}
+    },
+    {
+      "id": "PAIR-F07",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F07-1", "speaker_code": "SPK-CHEN", "text": "会员企业之间的供需对接会每两周举办一次，场地使用B座多功能厅。"}
+      ],
+      "item": {"id": "ITM-F07", "item_type": "lead", "text": "平台撮合机制初见成效，跨公司协作需求旺盛，后续可探索常态化运作模式。", "citations": [{"segment_id": "SEG-F07-1", "evidence_quote": "会员企业之间的供需对接会每两周举办一次"}]}
+    },
+    {
+      "id": "PAIR-F08",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F08-1", "speaker_code": "SPK-ZHANG", "text": "前台接待礼仪培训已经完成，后续会安排季度复训巩固效果。"}
+      ],
+      "item": {"id": "ITM-F08", "item_type": "point", "text": "服务人员职业素养培训体系逐步完善，人才梯队建设稳步推进。", "citations": [{"segment_id": "SEG-F08-1", "evidence_quote": "前台接待礼仪培训已经完成"}]}
+    },
+    {
+      "id": "PAIR-F09",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F09-1", "speaker_code": "SPK-LI", "text": "上个月会员活动一共办了8场，参与人次超过400。"}
+      ],
+      "item": {"id": "ITM-F09", "item_type": "point", "text": "上个月会员活动共办12场，参与人次突破600。", "citations": [{"segment_id": "SEG-F09-1", "evidence_quote": "上个月会员活动一共办了8场"}]}
+    },
+    {
+      "id": "PAIR-F10",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F10-1", "speaker_code": "SPK-WANG", "text": "B座二层的装修工程已经收尾，验收合格后即可交付使用。"}
+      ],
+      "item": {"id": "ITM-F10", "item_type": "action_item", "owner_code": "SPK-WANG", "text": "跟进B座二层交付：装修总价30万元，验收后一周内完成移交。", "citations": [{"segment_id": "SEG-F10-1", "evidence_quote": "B座二层的装修工程已经收尾，验收合格后即可交付使用"}]}
+    },
+    {
+      "id": "PAIR-F11",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F11-1", "speaker_code": "SPK-CHEN", "text": "智能门禁系统安装完毕，正在做最后的联调测试。"}
+      ],
+      "item": {"id": "ITM-F11", "item_type": "point", "text": "智能门禁项目已投入35万元，预计下月正式上线运行。", "citations": [{"segment_id": "SEG-F11-1", "evidence_quote": "智能门禁系统安装完毕，正在做最后的联调测试"}]}
+    },
+    {
+      "id": "PAIR-F12",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F12-1", "speaker_code": "SPK-ZHANG", "text": "季度经营分析会改到每月举办，方便及时跟踪预算执行情况。"}
+      ],
+      "item": {"id": "ITM-F12", "item_type": "resolution", "text": "决议：经营分析会自下季度起改为每月举办，预算执行偏差超过5%时专项复盘。", "citations": [{"segment_id": "SEG-F12-1", "evidence_quote": "季度经营分析会改到每月举办"}]}
+    },
+    {
+      "id": "PAIR-F13",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F13-1", "speaker_code": "SPK-LI", "text": "新的会员积分商城上线后兑换量明显上升，热门商品需要补货。"}
+      ],
+      "item": {"id": "ITM-F13", "item_type": "point", "text": "会员积分商城上线首月兑换量达3200单，运营效果超预期。", "citations": [{"segment_id": "SEG-F13-1", "evidence_quote": "新的会员积分商城上线后兑换量明显上升"}]}
+    },
+    {
+      "id": "PAIR-F14",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F14-1", "speaker_code": "SPK-WANG", "text": "外包客服团队的服务评分连续三个月保持在良好水平。"}
+      ],
+      "item": {"id": "ITM-F14", "item_type": "resolution", "text": "决议：外包客服合同续签一年，年度服务费调整为28万元并增加绩效考核条款。", "citations": [{"segment_id": "SEG-F14-1", "evidence_quote": "外包客服团队的服务评分连续三个月保持在良好水平"}]}
+    },
+    {
+      "id": "PAIR-F15",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F15-1", "speaker_code": "SPK-CHEN", "text": "地下车库的照明改造已经列入计划，优先更换能耗高的老旧灯组。"}
+      ],
+      "item": {"id": "ITM-F15", "item_type": "action_item", "owner_code": "SPK-CHEN", "text": "地下车库照明改造预算15万元，要求月底前完成招标。", "citations": [{"segment_id": "SEG-F15-1", "evidence_quote": "地下车库的照明改造已经列入计划，优先更换能耗高的老旧灯组"}]}
+    },
+    {
+      "id": "PAIR-F16",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F16-1", "speaker_code": "SPK-ZHANG", "text": "本季度新签会员企业11家，主要集中在智能制造和新能源方向。"}
+      ],
+      "item": {"id": "ITM-F16", "item_type": "point", "text": "本季度新签会员企业15家，新能源汽车方向占比过半。", "citations": [{"segment_id": "SEG-F16-1", "evidence_quote": "本季度新签会员企业11家"}]}
+    },
+    {
+      "id": "PAIR-F17",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F17-1", "speaker_code": "SPK-LI", "text": "路演厅的音响设备已经全部更换，音质得到活动主办方的肯定。"}
+      ],
+      "item": {"id": "ITM-F17", "item_type": "action_item", "owner_code": "SPK-LI", "text": "音响设备更换项目由设备部王工负责，总价12万元。", "citations": [{"segment_id": "SEG-F17-1", "evidence_quote": "路演厅的音响设备已经全部更换"}]}
+    },
+    {
+      "id": "PAIR-F18",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F18-1", "speaker_code": "SPK-WANG", "text": "会员企业走访计划覆盖了全部一层商户，反馈问题已整理成清单。"}
+      ],
+      "item": {"id": "ITM-F18", "item_type": "point", "text": "会员企业走访完成率95%，共收集问题32条并已全部办结。", "citations": [{"segment_id": "SEG-F18-1", "evidence_quote": "会员企业走访计划覆盖了全部一层商户"}]}
+    },
+    {
+      "id": "PAIR-F19",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F19-1", "speaker_code": "SPK-ZHANG", "text": "年度招商目标完成进度过半，剩余重点是数字经济与专业服务两类企业。"}
+      ],
+      "item": {"id": "ITM-F19", "item_type": "lead", "text": "线索：专业服务类企业拓客由李经理牵头，目标年底前签约8家。", "citations": [{"segment_id": "SEG-F19-1", "evidence_quote": "剩余重点是数字经济与专业服务两类企业"}]}
+    },
+    {
+      "id": "PAIR-F20",
+      "label": "fabricated",
+      "segments": [
+        {"id": "SEG-F20-1", "speaker_code": "SPK-CHEN", "text": "电梯维保单位的服务响应及时，本月未发生困人故障。"}
+      ],
+      "item": {"id": "ITM-F20", "item_type": "action_item", "owner_code": "SPK-ZHANG", "text": "电梯维保合同续签由张主管负责，年度维保费9万元。", "citations": [{"segment_id": "SEG-F20-1", "evidence_quote": "电梯维保单位的服务响应及时，本月未发生困人故障"}]}
+    }
+  ]
+}

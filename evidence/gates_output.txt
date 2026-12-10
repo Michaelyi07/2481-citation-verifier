@@ -1,0 +1,19 @@
+============================================================
+[PASS] AC1 citation_missing
+       nonexistent segment id -> error CITATION_MISSING
+[PASS] AC1b empty segment_ids
+       empty citations -> error CITATION_MISSING
+[PASS] AC2 unsupported_number
+       fabricated number -> error UNSUPPORTED_NUMBER
+[PASS] AC3 quote drop + counter
+       dropped_candidates=1 (expected 1)
+[PASS] boundary 0.14/0.15/0.16
+       0.14 warns=True, 0.15 warns=False (>= passes), 0.16 warns=False
+[PASS] AC4 calibration numbers
+       t=0.15: fabricated caught 20/20, positive false flags 0/20
+[PASS] fixtures 20/20
+       total=40, positive=20, fabricated=20
+[PASS] overlap harness exact 0.15
+       15 shared / 100 item bigrams == 0.15 exactly
+============================================================
+ALL GATES: PASS
